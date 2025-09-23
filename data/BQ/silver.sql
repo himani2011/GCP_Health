@@ -1,6 +1,6 @@
--- IN THIS WE WE WILL IMPLEMENTING BOTH SCD2 AND CDM LOGIC FOR THE SILVER TABLES
+-- SCD2 AND CDM LOGIC FOR THE SILVER TABLES
 
--- 1. Create table departments by Merge Data from Hospital A & B  
+-- 1. Creating table departments by Merging Data from Hospital A & B  
 CREATE TABLE IF NOT EXISTS `decent-habitat-471916-e7.silver_dataset.departments` (
     Dept_Id STRING,
     SRC_Dept_Id STRING,
@@ -32,7 +32,7 @@ FROM (
 
 -------------------------------------------------------------------------------------------------------
 
--- 1. Create table providers by Merge Data from Hospital A & B  
+-- 1. Creating table providers by Merging Data from Hospital A & B  
 CREATE TABLE IF NOT EXISTS `decent-habitat-471916-e7.silver_dataset.providers` (
     ProviderID STRING,
     FirstName STRING,
@@ -69,7 +69,7 @@ FROM (
 
 -------------------------------------------------------------------------------------------------------
 
--- 1. Create patients Table in BigQuery
+-- 1. Creating patients Table in BigQuery
 CREATE TABLE IF NOT EXISTS `decent-habitat-471916-e7.silver_dataset.patients` (
     Patient_Key STRING,
     SRC_PatientID STRING,
@@ -89,7 +89,7 @@ CREATE TABLE IF NOT EXISTS `decent-habitat-471916-e7.silver_dataset.patients` (
     is_current BOOL
 );
 
---Create a quality_checks temp table
+--Creating a quality_checks temp table
 CREATE OR REPLACE TABLE `decent-habitat-471916-e7.silver_dataset.quality_checks` AS
 SELECT DISTINCT 
     CONCAT(SRC_PatientID, '-', datasource) AS Patient_Key,

@@ -1,5 +1,4 @@
--- Description: Create external tables for bronze dataset in BigQuery
--- please do not forget to replace the bucket path
+-- external tables for bronze dataset in BigQuery
 
 CREATE EXTERNAL TABLE IF NOT EXISTS `decent-habitat-471916-e7.bronze_dataset.departments_ha` 
 OPTIONS (

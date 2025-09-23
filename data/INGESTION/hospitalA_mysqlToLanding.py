@@ -29,7 +29,7 @@ MYSQL_CONFIG = {
     "url": "jdbc:mysql://34.123.215.217:3306/hospital-1-db?useSSL=false&allowPublicKeyRetrieval=true",
     "driver": "com.mysql.cj.jdbc.Driver",
     "user": "myuser",
-    "password": "MyUser11@"
+    "password": "wtw"
 }
 
 ##------------------------------------------------------------------------------------------------------------------##
